@@ -6,13 +6,13 @@ Sistema: docker
 Cal executar totes les comandes com a usuari root
 
 ## Descarregar imatge mongo de repositoris de Docker
-docker pull mongo # Descarregar imatge
+`docker pull mongo` # Descarregar imatge
 
 ## Persistència de dades
-`mkdir /data/dbrubrica `
-`chown miquel /data/dbrubrica`
-`docker volume create rubricadb`
-`docker run -it -v rubricadb:/data/dbrubrica --name mongodb -d mongo`
+`mkdir /data/dbrubrica` 
+`chown miquel /data/dbrubrica` 
+`docker volume create rubricadb` 
+`docker run -it -v rubricadb:/data/dbrubrica --name mongodb -d mongo` 
 
 # Comprovació base de dades
 
