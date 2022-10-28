@@ -5,6 +5,11 @@ Pendent de codificar el password!
 
 db.usuaris.insertMany([{ "user" : "mboada", "password" : "mb", "rol" : "teacher", "nom" : "Miquel Boada", "cursos" : [ "2DAW", "2DAM" ] }, {  "user" : "gbarris", "password" : "gb",  "rol" : "student", "nom" : "Guillem Barris", "cursos" : [ "2DAW" ] }, { "user" : "aasix", "password" : "aa", "rol" : "student", "nom" : "Alumne 2ASIX", "cursos" : [ "2ASIX" ] }, {  "user" : "acalvo", "password":"ac", "rol" : "student", "nom" : "Alex Calvo", "cursos" : [ "2DAW" ] }, { "user" : "jcasamitjana", "password" : "jc", "rol" : "student", "nom" : "Jaume Casamitjana", "cursos" : [ "2DAW", "2DAM" ] }] )
 
+Per a codificar el password utilitzem l'equivalent a l'adreça http://localhost:4200/passwords . Ens genera un password amb el sistema bcrypt. Guardem aquest password directament a la base de dades. Exemple:
+
+db.usuaris.insertMany([{ "user" : "mboadah", "password" : "$2a$12$mVYBsLOrlP0JGLNsqnS6QexC28B7UvMtp3nAaHZhz8hGLN.DAfDQ.", "rol" : "teacher", "nom" : "Miquel Boada Hash", "cursos" : [ "2DAW", "2DAM" ] }] )
+
+
 # Rúbrica
 Cal fer una rúbrica per curs
 
