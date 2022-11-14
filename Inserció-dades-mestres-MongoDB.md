@@ -13,4 +13,4 @@ db.usuaris.insertMany([{ "user" : "mboadah", "password" : "$2a$12$mVYBsLOrlP0JGL
 # Rúbrica
 Cal fer una rúbrica per curs
 
-db.capacitats.insertMany([{ "curs" : "2DAW", "capacitats" : [ { "capacitat" : "puntualitat", "valoracio" : [ { "nom" : "Menys d'un 95%", "min" : 6, "max" : 10 }, { "nom" : "Menys d'un 75%", "min" : 3, "max" : 6 }, { "nom" : "Menys d'un 65%", "min" : 0, "max" : 3 } ] }, { "capacitat" : "terminis", "valoracio" : [ { "nom" : "Menys d'un 95%", "min" : 6, "max" : 10 }, { "nom" : "Menys d'un 75%", "min" : 3, "max" : 6 }, { "nom" : "Menys d'un 65%", "min" : 0, "max" : 3 } ] } ] }])
+`db.capacitats.insertMany([{ "curs" : "2DAW", "capacitats" : [ { "capacitat" : "puntualitat", "valoracio" : [ { "nom" : "Menys d'un 95%", "min" : 6, "max" : 10 }, { "nom" : "Menys d'un 75%", "min" : 3, "max" : 6 }, { "nom" : "Menys d'un 65%", "min" : 0, "max" : 3 } ] }, { "capacitat" : "terminis", "valoracio" : [ { "nom" : "Menys d'un 95%", "min" : 6, "max" : 10 }, { "nom" : "Menys d'un 75%", "min" : 3, "max" : 6 }, { "nom" : "Menys d'un 65%", "min" : 0, "max" : 3 } ] } ] }])`
