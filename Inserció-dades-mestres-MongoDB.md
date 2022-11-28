@@ -12,15 +12,10 @@ Per a codificar el password utilitzem l'equivalent a l'adreça http://localhost:
 
 # Rúbrica
 
-## Assisteix a les classes amb puntualitat
-
-
-## Compleix els terminis de lliurament
-
-
-## Realitza les tasques deforma autònoma
-
-## Tracta les persones amb educació
+**Assisteix a les classes amb puntualitat**
+**Compleix els terminis de lliurament**
+**Realitza les tasques deforma autònoma**
+**Tracta les persones amb educació**
 
 
 Cal fer una rúbrica per curs
